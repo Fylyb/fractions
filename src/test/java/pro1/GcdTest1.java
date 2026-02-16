@@ -6,7 +6,7 @@ class GcdTest1 {
     void test()
     {
         Assertions.assertEquals(
-                0,
+                10,
                 NumericUtils.gcd(20,50)
 
         );
